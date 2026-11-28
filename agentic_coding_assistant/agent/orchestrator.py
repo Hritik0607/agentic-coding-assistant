@@ -1,5 +1,5 @@
-from educosys_claude.agent.factory import build_agent
-from educosys_claude.observability.logger import get_logger
+from agentic_coding_assistant.agent.factory import build_agent
+from agentic_coding_assistant.observability.logger import get_logger
 
 
 logger = get_logger(__name__)

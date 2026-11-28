@@ -1,8 +1,8 @@
 from langchain.tools import tool
 
 
-from educosys_claude.context.retrievers.semantic_chroma import retrieve
-from educosys_claude.observability.logger import get_logger
+from agentic_coding_assistant.context.retrievers.semantic_chroma import retrieve
+from agentic_coding_assistant.observability.logger import get_logger
 
 
 logger = get_logger(__name__)

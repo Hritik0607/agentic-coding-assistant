@@ -6,11 +6,11 @@ from rich.prompt import Prompt
 import chromadb
 
 
-from educosys_claude.config import config
-from educosys_claude.context.indexers.semantic_chroma import index_codebase
-from educosys_claude.llm.factory import get_llm, get_embedder
-from educosys_claude.observability.logger import get_logger
-from educosys_claude.agent.orchestrator import handle_query
+from agentic_coding_assistant.config import config
+from agentic_coding_assistant.context.indexers.semantic_chroma import index_codebase
+from agentic_coding_assistant.llm.factory import get_llm, get_embedder
+from agentic_coding_assistant.observability.logger import get_logger
+from agentic_coding_assistant.agent.orchestrator import handle_query
 
 
 # Load .env before anything else

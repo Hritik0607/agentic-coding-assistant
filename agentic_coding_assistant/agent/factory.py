@@ -2,9 +2,9 @@ from langchain.agents import create_agent
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
 
-from educosys_claude.llm.factory import get_llm
-from educosys_claude.agent.tools import search_codebase
-from educosys_claude.observability.logger import get_logger
+from agentic_coding_assistant.llm.factory import get_llm
+from agentic_coding_assistant.agent.tools import search_codebase
+from agentic_coding_assistant.observability.logger import get_logger
 
 
 logger = get_logger(__name__)
