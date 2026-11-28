@@ -91,11 +91,13 @@ def run():
          logger.info("Shutting down")
          console.print("[dim]Goodbye![/dim]")
          break
-     elif user_input.startswith("/ask "):
+    elif user_input.startswith("/ask "):
          question = user_input.removeprefix("/ask ").strip()
          logger.info(f"Ask command received: {question}")
          console.print(f"[dim]Searching for: {question}...[/dim]")
-         # TODO: call retriever + LLM
+         response = handle_query(question)
+         console.print(response)
+
      elif user_input == "/show_semantic_index":
          logger.info("Showing semantic index")
          show_semantic_index(collection)
