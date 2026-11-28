@@ -15,3 +15,11 @@ chromadb:
 elasticsearch:
  url: http://localhost:9200
  index_name: codebase
+
+
+vector_store:
+ provider: qdrant
+
+
+qdrant:
+ collection_name: codebase
