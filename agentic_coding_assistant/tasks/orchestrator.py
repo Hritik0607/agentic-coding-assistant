@@ -122,7 +122,7 @@ async def handle_plan_command(goal: str) -> None:
         1. Check DB for an existing approved project → resume + recover if found
         2. Otherwise: plan → human approval loop → persist → execute
     """
-    db_path = config.get("tasks", {}).get("db_path", ".educosys/tasks.db")
+    db_path = config.get("tasks", {}).get("db_path", ".coding_assistant/tasks.db")
     store   = SQLiteTaskStore(db_path)
     recover = RecoveryManager(store)
 
