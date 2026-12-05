@@ -1,5 +1,5 @@
-from educosys_claude.config import config
-from educosys_claude.observability.logger import get_logger
+from agentic_coding_assistant.config import config
+from agentic_coding_assistant.observability.logger import get_logger
 
 
 logger = get_logger(__name__)
