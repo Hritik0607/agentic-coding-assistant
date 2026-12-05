@@ -22,9 +22,14 @@ vector_store:
  retrieval_mode: dense  # dense | sparse | hybrid
 
 
+tasks:
+ db_path: .coding_assistant/tasks.db
+
+
 llm:
  provider: openai        # openai | anthropic
  model: gpt-5.5
+ judge_model: gpt-4o-mini  # cheaper model used only for LLM-as-judge
 
 
 embeddings:
