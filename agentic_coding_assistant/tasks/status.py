@@ -1,9 +1,7 @@
 from __future__ import annotations
 
-
 from rich.console import Console
 from rich.table import Table
-
 
 from agentic_coding_assistant.config import config
 from agentic_coding_assistant.tasks.task_store import SQLiteTaskStore
@@ -23,7 +21,7 @@ _STATUS_STYLE = {
 
 def show_task_status() -> None:
     """Print a Rich table of all tasks for the latest approved project."""
-    db_path    = config.get("tasks", {}).get("db_path", ".educosys/tasks.db")
+    db_path    = config.get("tasks", {}).get("db_path", ".coding_assistant/tasks.db")
     store      = SQLiteTaskStore(db_path)
     project_id = store.get_latest_approved_project()
 
