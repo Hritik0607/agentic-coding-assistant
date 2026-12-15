@@ -19,3 +19,4 @@ poetry.lock
 # Virtual environments
 .venv/
 venv/
+docs/
