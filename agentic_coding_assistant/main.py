@@ -2,6 +2,7 @@ import asyncio
 from pathlib import Path
 from dotenv import load_dotenv
 from rich.console import Console
+from rich.markdown import Markdown
 from rich.prompt import Prompt
 
 from agentic_coding_assistant.config import config
@@ -93,7 +94,7 @@ async def _run_async():
                        agent, question, session_id,
                        semantic_cache=semantic_cache, cache_domain=cache_domain,
                    )
-                   console.print(response)
+                   console.print(Markdown(response))
                elif user_input == "/reindex":
                    console.print("[dim]Re-indexing current directory...[/dim]")
                    get_or_create_index()
